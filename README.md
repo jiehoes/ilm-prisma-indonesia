@@ -56,6 +56,7 @@ yang mengerjakan A dan B dan C sekaligus" dapat dipertahankan.
 scripts/
   telusur_literatur.py        Penelusuran OpenAlex — delapan string, dedup, unduh
   saring_korpus.py            Penyaringan dua korpus sampai tahap inklusi
+  sebaran_korpus.py           Sebaran wilayah kajian & tataran pemerintahan
   siapkan_data_uji_novelty.py Merangkum keluaran menjadi CSV & JSON ringan
   buat_diagram_prisma.py      Diagram alir PRISMA 2020 — memuat kelas Kanvas,
                               perakit SVG berukuran cetak
@@ -90,6 +91,10 @@ python scripts/saring_korpus.py <folder-kerja>
 
 # 4. Gambar diagram alir PRISMA
 python scripts/buat_diagram_prisma.py <folder-keluaran>
+
+# 5. Hitung sebaran wilayah kajian dan tataran pemerintahan
+#    (tanpa argumen ia mencari data/disertakan_akademik.csv sendiri)
+python scripts/sebaran_korpus.py
 ```
 
 Dua hal yang dapat diatur lewat lingkungan:
@@ -179,6 +184,51 @@ Seluruhnya **704 karya dan dokumen**.
 | Teks tak terjangkau — pengambilan berkas gagal | 9 |
 | Bukan dokumen kebijakan — paparan, ensiklopedia, laman umum | 4 |
 | Bukan dokumen kebijakan — sumber tak teridentifikasi | 1 |
+
+### Sebaran wilayah kajian dan tataran pemerintahan
+
+Diturunkan dari **judul dan abstrak** 669 karya yang disertakan, memakai aturan
+kata kunci berbatas kata (`sebaran_korpus.py`). Yang terukur adalah
+**penyebutan**, bukan kedalaman pembahasan — karya yang meneliti satu kabupaten
+secara mendalam tetapi tidak menyebut kata "district" pada abstraknya tidak
+terhitung. Satu karya dapat menyebut beberapa wilayah maupun tataran sekaligus,
+jadi angkanya **tidak saling meniadakan** dan tidak berjumlah 669.
+
+| Wilayah kajian | Karya | % |
+|---|---:|---:|
+| Eropa | 115 | 17,2 |
+| Afrika | 66 | 9,9 |
+| Asia Timur & Selatan | 62 | 9,3 |
+| Amerika Utara | 52 | 7,8 |
+| Indonesia | 49 | 7,3 |
+| Amerika Latin | 38 | 5,7 |
+| Australia & Pasifik | 28 | 4,2 |
+| Asia Tenggara selain Indonesia | 21 | 3,1 |
+| *tanpa wilayah tertentu* | 295 | 44,1 |
+
+| Tataran pemerintahan | Karya | % |
+|---|---:|---:|
+| Global / internasional | 179 | 26,8 |
+| Nasional | 107 | 16,0 |
+| Kabupaten / pemerintahan lokal | 99 | 14,8 |
+| Provinsi / subnasional menengah | 46 | 6,9 |
+| *tanpa penyebutan tataran* | 337 | 50,4 |
+
+Yang paling menentukan bukan kedua tabel itu melainkan berapa tataran yang
+disebut satu karya **sekaligus**:
+
+| Tataran yang disebut sekaligus | Karya | % |
+|---|---:|---:|
+| tidak satu pun | 337 | 50,4 |
+| satu tataran | 250 | 37,4 |
+| dua tataran | 67 | 10,0 |
+| tiga tataran | 13 | 1,9 |
+| keempat tataran | 2 | 0,3 |
+
+Hanya **12 persen** karya berbicara pada dua tataran atau lebih, dan **2 persen**
+pada tiga atau lebih. Kepustakaan ini hampir seluruhnya berbicara di dalam satu
+tataran — keterhubungan antar-tataran jarang menjadi ruang bicara sejak dari
+kepustakaan akademiknya, dan itulah celah yang hendak diisi.
 
 ---
 
