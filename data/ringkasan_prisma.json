@@ -1,0 +1,85 @@
+{
+  "pangkalan": "OpenAlex",
+  "penyaring": "type:types/article|types/review,language:languages/en|languages/id",
+  "blok": [
+    {
+      "nama": "S1 inti",
+      "string": "\"integrated landscape management\" OR \"integrated landscape approach\" OR \"landscape approach\" OR \"landscape governance\" OR \"jurisdictional approach\"",
+      "rekaman": 2370
+    },
+    {
+      "nama": "S2 tinjauan sistematis",
+      "string": "(\"integrated landscape management\" OR \"integrated landscape approach\" OR \"landscape approach\" OR \"landscape governance\" OR \"jurisdictional approach\") AND (\"systematic review\" OR \"systematic map\" OR \"scoping review\" OR \"literature review\")",
+      "rekaman": 81
+    },
+    {
+      "nama": "S3 definisi dan konsep",
+      "string": "(\"integrated landscape management\" OR \"integrated landscape approach\" OR \"landscape approach\" OR \"landscape governance\" OR \"jurisdictional approach\") AND (definition OR definitions OR conceptual OR conceptualisation OR conceptualization)",
+      "rekaman": 225
+    },
+    {
+      "nama": "S4 lintas tataran",
+      "string": "(\"integrated landscape management\" OR \"integrated landscape approach\" OR \"landscape approach\" OR \"landscape governance\" OR \"jurisdictional approach\") AND (\"multi-level\" OR multilevel OR \"cross-scale\" OR \"multi-scale\" OR \"multiple scales\")",
+      "rekaman": 74
+    },
+    {
+      "nama": "S5 indikator",
+      "string": "(\"integrated landscape management\" OR \"integrated landscape approach\" OR \"landscape approach\" OR \"landscape governance\" OR \"jurisdictional approach\") AND (indicator OR indicators OR metrics OR criteria)",
+      "rekaman": 263
+    },
+    {
+      "nama": "S6 Indonesia",
+      "string": "(\"integrated landscape management\" OR \"integrated landscape approach\" OR \"landscape approach\" OR \"landscape governance\" OR \"jurisdictional approach\") AND Indonesia",
+      "rekaman": 88
+    },
+    {
+      "nama": "S7 kabupaten dan subnasional",
+      "string": "(\"integrated landscape management\" OR \"integrated landscape approach\" OR \"landscape approach\" OR \"landscape governance\" OR \"jurisdictional approach\") AND (district OR regency OR subnational OR \"local government\")",
+      "rekaman": 142
+    },
+    {
+      "nama": "S8 yurisdiksi dan keberlanjutan",
+      "string": "\"jurisdictional approach\" AND (sustainability OR certification OR deforestation OR commodity)",
+      "rekaman": 60
+    }
+  ],
+  "teridentifikasi_kasar": 3303,
+  "duplikat_dibuang": 934,
+  "setelah_dedup": 2369,
+  "penyaringan": {
+    "akademik": {
+      "korpus": "KORPUS AKADEMIK",
+      "disaring": 2369,
+      "dikeluarkan_penyaringan": 1098,
+      "dinilai_teks_penuh": 1271,
+      "dikeluarkan_kelayakan": 602,
+      "disertakan": 669,
+      "alasan_penyaringan": {
+        "tidak relevan — di luar ranah tata kelola lanskap": 911,
+        "tidak relevan — lanskap dalam arti bidang lain": 187
+      },
+      "alasan_kelayakan": {
+        "tidak memuat definisi, indikator, maupun tataran": 307,
+        "tidak memuat rumusan pengelolaan lanskap terpadu": 189,
+        "teks tak terjangkau — abstrak tidak tersedia": 106
+      }
+    },
+    "kebijakan": {
+      "korpus": "KORPUS KEBIJAKAN",
+      "disaring": 93,
+      "dikeluarkan_penyaringan": 49,
+      "dinilai_teks_penuh": 44,
+      "dikeluarkan_kelayakan": 9,
+      "disertakan": 35,
+      "alasan_penyaringan": {
+        "bukan dokumen kebijakan — paparan, ensiklopedia, atau laman umum": 4,
+        "terbitan akademik — dinilai pada korpus akademik": 44,
+        "bukan dokumen kebijakan — sumber tak teridentifikasi": 1
+      },
+      "alasan_kelayakan": {
+        "teks tak terjangkau — pengambilan berkas gagal": 9
+      }
+    }
+  },
+  "catatan": "Penyaringan dijalankan dengan aturan kata kunci yang eksplisit, bukan oleh dua penilai manusia yang bekerja bebas. Hasilnya saringan awal; rekaman yang lolos wajib diperiksa manusia sebelum submit."
+}

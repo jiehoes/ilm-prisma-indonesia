@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="2691" viewBox="0 0 1500 2691" font-family="Calibri,Carlito,'Segoe UI',sans-serif">
+  <title>Diagram alir PRISMA</title>
+  <rect width="1500" height="2691" fill="#ffffff"/>
+  <defs><marker id="pn" markerWidth="10.6" markerHeight="10.6" refX="9.0" refY="5.3" orient="auto"><path d="M0,0 L10.6,5.3 L0,10.6 z" fill="#5d574c"/></marker></defs>
+<text x="780" y="62" font-size="52.9" font-weight="600" fill="#1b1d21" text-anchor="middle">Diagram Alir PRISMA</text>
+<text x="780" y="135" font-size="38.8" font-weight="400" fill="#1b1d21" text-anchor="middle">penelusuran definisi pengelolaan lanskap terpadu lintas tataran</text>
+<text x="780" y="185" font-size="38.8" font-weight="400" fill="#1b1d21" text-anchor="middle">pemerintahan di Indonesia</text>
+<rect x="120" y="260" width="640" height="133" rx="4" fill="#dcd6ca" stroke="#5d574c" stroke-width="1.4"/>
+<text x="440" y="315" font-size="38.8" font-weight="600" fill="#1b1d21" text-anchor="middle">KORPUS AKADEMIK</text>
+<text x="440" y="364" font-size="38.8" font-weight="600" fill="#1b1d21" text-anchor="middle">artikel telaah sejawat</text>
+<rect x="800" y="260" width="640" height="133" rx="4" fill="#dcd6ca" stroke="#5d574c" stroke-width="1.4"/>
+<text x="1120" y="315" font-size="38.8" font-weight="600" fill="#1b1d21" text-anchor="middle">KORPUS KEBIJAKAN</text>
+<text x="1120" y="364" font-size="38.8" font-weight="600" fill="#1b1d21" text-anchor="middle">dokumen dan grey literature</text>
+<rect x="120" y="414" width="640" height="360" rx="4" fill="#f4f2ee" stroke="#5d574c" stroke-width="1.4"/>
+<text x="144" y="514" font-size="37.0" font-weight="400" fill="#1b1d21" text-anchor="start">Rekaman teridentifikasi:</text>
+<text x="144" y="560" font-size="37.0" font-weight="400" fill="#1b1d21" text-anchor="start">OpenAlex, delapan string pencarian</text>
+<text x="144" y="607" font-size="37.0" font-weight="400" fill="#1b1d21" text-anchor="start">(n = 3.303)</text>
+<text x="144" y="654" font-size="37.0" font-weight="400" fill="#1b1d21" text-anchor="start">Scopus dan Web of Science:</text>
+<text x="144" y="700" font-size="37.0" font-weight="400" fill="#1b1d21" text-anchor="start">tidak terjangkau tanpa langganan</text>
+<rect x="800" y="414" width="640" height="360" rx="4" fill="#f4f2ee" stroke="#5d574c" stroke-width="1.4"/>
+<text x="824" y="467" font-size="37.0" font-weight="400" fill="#1b1d21" text-anchor="start">Dokumen teridentifikasi:</text>
+<text x="824" y="514" font-size="37.0" font-weight="400" fill="#1b1d21" text-anchor="start">repositori lembaga, penelusuran</text>
+<text x="824" y="560" font-size="37.0" font-weight="400" fill="#1b1d21" text-anchor="start">terarah (n = 93)</text>
+<text x="824" y="607" font-size="37.0" font-weight="400" fill="#1b1d21" text-anchor="start">CIFOR-ICRAF · EFI · FAO ·</text>
+<text x="824" y="654" font-size="37.0" font-weight="400" fill="#1b1d21" text-anchor="start">UNCCD · UNDP</text>
+<text x="824" y="700" font-size="37.0" font-weight="400" fill="#1b1d21" text-anchor="start">Bank Dunia · GEF · UN-REDD ·</text>
+<text x="824" y="747" font-size="37.0" font-weight="400" fill="#1b1d21" text-anchor="start">GCF Task Force</text>
+<rect x="240" y="804" width="520" height="72" rx="4" fill="#f7f2f2" stroke="#5d574c" stroke-width="1.4" stroke-dasharray="7.8 6.3"/>
+<text x="258" y="852" font-size="33.5" font-weight="400" fill="#1b1d21" text-anchor="start">Duplikat dibuang (n = 934)</text>
+<path d="M170,841 L236,841" fill="none" stroke="#5d574c" stroke-width="1.5" marker-end="url(#pn)"/>
+<rect x="920" y="804" width="520" height="72" rx="4" fill="#f7f2f2" stroke="#5d574c" stroke-width="1.4" stroke-dasharray="7.8 6.3"/>
+<text x="938" y="852" font-size="33.5" font-weight="400" fill="#1b1d21" text-anchor="start">Duplikat dibuang (n = 0)</text>
+<path d="M850,841 L916,841" fill="none" stroke="#5d574c" stroke-width="1.5" marker-end="url(#pn)"/>
+<path d="M170,774 L170,907" fill="none" stroke="#5d574c" stroke-width="1.5" marker-end="url(#pn)"/>
+<path d="M850,774 L850,907" fill="none" stroke="#5d574c" stroke-width="1.5" marker-end="url(#pn)"/>
+<rect x="40" y="414" width="52" height="462" rx="4" fill="#e9e5dd" stroke="#5d574c" stroke-width="1.1"/>
+<text transform="translate(79,646) rotate(-90)" font-size="37.0" font-weight="600" fill="#5d574c" text-anchor="middle">IDENTIFIKASI</text>
+<rect x="120" y="907" width="640" height="173" rx="4" fill="#f4f2ee" stroke="#5d574c" stroke-width="1.4"/>
+<text x="440" y="983" font-size="37.0" font-weight="400" fill="#1b1d21" text-anchor="middle">Disaring atas judul dan abstrak</text>
+<text x="440" y="1029" font-size="37.0" font-weight="400" fill="#1b1d21" text-anchor="middle">(n = 2.369)</text>
+<rect x="800" y="907" width="640" height="173" rx="4" fill="#f4f2ee" stroke="#5d574c" stroke-width="1.4"/>
+<text x="1120" y="959" font-size="37.0" font-weight="400" fill="#1b1d21" text-anchor="middle">Disaring atas judul dan sumber</text>
+<text x="1120" y="1006" font-size="37.0" font-weight="400" fill="#1b1d21" text-anchor="middle">terbitan</text>
+<text x="1120" y="1053" font-size="37.0" font-weight="400" fill="#1b1d21" text-anchor="middle">(n = 93)</text>
+<rect x="240" y="1110" width="520" height="241" rx="4" fill="#f7f2f2" stroke="#5d574c" stroke-width="1.4" stroke-dasharray="7.8 6.3"/>
+<text x="258" y="1158" font-size="33.5" font-weight="400" fill="#1b1d21" text-anchor="start">Dikeluarkan (n = 1.098)</text>
+<text x="258" y="1200" font-size="33.5" font-weight="400" fill="#1b1d21" text-anchor="start">di luar ranah tata kelola lanskap</text>
+<text x="258" y="1242" font-size="33.5" font-weight="400" fill="#1b1d21" text-anchor="start">(n = 911)</text>
+<text x="258" y="1284" font-size="33.5" font-weight="400" fill="#1b1d21" text-anchor="start">lanskap dalam arti bidang lain</text>
+<text x="258" y="1327" font-size="33.5" font-weight="400" fill="#1b1d21" text-anchor="start">(n = 187)</text>
+<path d="M170,1231 L236,1231" fill="none" stroke="#5d574c" stroke-width="1.5" marker-end="url(#pn)"/>
+<rect x="920" y="1110" width="520" height="241" rx="4" fill="#f7f2f2" stroke="#5d574c" stroke-width="1.4" stroke-dasharray="7.8 6.3"/>
+<text x="938" y="1158" font-size="33.5" font-weight="400" fill="#1b1d21" text-anchor="start">Dikeluarkan (n = 49)</text>
+<text x="938" y="1200" font-size="33.5" font-weight="400" fill="#1b1d21" text-anchor="start">terbitan akademik, dinilai di jalur</text>
+<text x="938" y="1242" font-size="33.5" font-weight="400" fill="#1b1d21" text-anchor="start">kiri (n = 44)</text>
+<text x="938" y="1284" font-size="33.5" font-weight="400" fill="#1b1d21" text-anchor="start">bukan terbitan resmi lembaga</text>
+<text x="938" y="1327" font-size="33.5" font-weight="400" fill="#1b1d21" text-anchor="start">(n = 5)</text>
+<path d="M850,1231 L916,1231" fill="none" stroke="#5d574c" stroke-width="1.5" marker-end="url(#pn)"/>
+<path d="M170,1080 L170,1381" fill="none" stroke="#5d574c" stroke-width="1.5" marker-end="url(#pn)"/>
+<path d="M850,1080 L850,1381" fill="none" stroke="#5d574c" stroke-width="1.5" marker-end="url(#pn)"/>
+<rect x="40" y="907" width="52" height="445" rx="4" fill="#e9e5dd" stroke="#5d574c" stroke-width="1.1"/>
+<text transform="translate(79,1129) rotate(-90)" font-size="37.0" font-weight="600" fill="#5d574c" text-anchor="middle">PENYARINGAN</text>
+<rect x="120" y="1381" width="640" height="127" rx="4" fill="#e9e5dd" stroke="#5d574c" stroke-width="1.4"/>
+<text x="440" y="1434" font-size="37.0" font-weight="400" fill="#1b1d21" text-anchor="middle">Dinilai kelayakannya</text>
+<text x="440" y="1481" font-size="37.0" font-weight="400" fill="#1b1d21" text-anchor="middle">(n = 1.271)</text>
+<rect x="800" y="1381" width="640" height="127" rx="4" fill="#e9e5dd" stroke="#5d574c" stroke-width="1.4"/>
+<text x="1120" y="1434" font-size="37.0" font-weight="400" fill="#1b1d21" text-anchor="middle">Dinilai kelayakannya</text>
+<text x="1120" y="1481" font-size="37.0" font-weight="400" fill="#1b1d21" text-anchor="middle">(n = 44)</text>
+<rect x="240" y="1538" width="520" height="326" rx="4" fill="#f7f2f2" stroke="#5d574c" stroke-width="1.4" stroke-dasharray="7.8 6.3"/>
+<text x="258" y="1586" font-size="33.5" font-weight="400" fill="#1b1d21" text-anchor="start">Dikeluarkan beserta alasannya</text>
+<text x="258" y="1628" font-size="33.5" font-weight="400" fill="#1b1d21" text-anchor="start">(n = 602)</text>
+<text x="258" y="1670" font-size="33.5" font-weight="400" fill="#1b1d21" text-anchor="start">tidak memuat definisi, indikator,</text>
+<text x="258" y="1712" font-size="33.5" font-weight="400" fill="#1b1d21" text-anchor="start">atau tataran (n = 307)</text>
+<text x="258" y="1755" font-size="33.5" font-weight="400" fill="#1b1d21" text-anchor="start">tidak memuat rumusan lanskap</text>
+<text x="258" y="1797" font-size="33.5" font-weight="400" fill="#1b1d21" text-anchor="start">terpadu (n = 189)</text>
+<text x="258" y="1839" font-size="33.5" font-weight="400" fill="#1b1d21" text-anchor="start">teks tak terjangkau (n = 106)</text>
+<path d="M170,1701 L236,1701" fill="none" stroke="#5d574c" stroke-width="1.5" marker-end="url(#pn)"/>
+<rect x="920" y="1538" width="520" height="326" rx="4" fill="#f7f2f2" stroke="#5d574c" stroke-width="1.4" stroke-dasharray="7.8 6.3"/>
+<text x="938" y="1649" font-size="33.5" font-weight="400" fill="#1b1d21" text-anchor="start">Dikeluarkan beserta alasannya</text>
+<text x="938" y="1691" font-size="33.5" font-weight="400" fill="#1b1d21" text-anchor="start">(n = 9)</text>
+<text x="938" y="1734" font-size="33.5" font-weight="400" fill="#1b1d21" text-anchor="start">teks tak terjangkau —</text>
+<text x="938" y="1776" font-size="33.5" font-weight="400" fill="#1b1d21" text-anchor="start">pengambilan gagal (n = 9)</text>
+<path d="M850,1701 L916,1701" fill="none" stroke="#5d574c" stroke-width="1.5" marker-end="url(#pn)"/>
+<rect x="40" y="1381" width="52" height="482" rx="4" fill="#e9e5dd" stroke="#5d574c" stroke-width="1.1"/>
+<text transform="translate(79,1623) rotate(-90)" font-size="37.0" font-weight="600" fill="#5d574c" text-anchor="middle">KELAYAKAN</text>
+<path d="M170,1508 L170,1880 L580,1880 L580,1906" fill="none" stroke="#5d574c" stroke-width="1.5" marker-end="url(#pn)"/>
+<path d="M850,1508 L850,1880 L980,1880 L980,1906" fill="none" stroke="#5d574c" stroke-width="1.5" marker-end="url(#pn)"/>
+<rect x="120" y="1906" width="1320" height="139" rx="4" fill="#cbc3b3" stroke="#5d574c" stroke-width="2.2"/>
+<text x="780" y="1964" font-size="40.6" font-weight="600" fill="#1b1d21" text-anchor="middle">Disertakan dalam sintesis (n = 704) — akademik (n = 669) ·</text>
+<text x="780" y="2015" font-size="40.6" font-weight="600" fill="#1b1d21" text-anchor="middle">kebijakan (n = 35)</text>
+<path d="M780,2045 L780,2075" fill="none" stroke="#5d574c" stroke-width="1.5" marker-end="url(#pn)"/>
+<rect x="120" y="2075" width="1320" height="173" rx="4" fill="#e9e5dd" stroke="#5d574c" stroke-width="1.4"/>
+<text x="780" y="2127" font-size="37.0" font-weight="400" fill="#1b1d21" text-anchor="middle">Analisis isi — unit analisis: pernyataan definisi</text>
+<text x="780" y="2174" font-size="37.0" font-weight="400" fill="#1b1d21" text-anchor="middle">dikoding terhadap enam dimensi (D1–D6) × empat tataran (global · nasional ·</text>
+<text x="780" y="2221" font-size="37.0" font-weight="400" fill="#1b1d21" text-anchor="middle">provinsi · kabupaten)</text>
+<rect x="40" y="1906" width="52" height="342" rx="4" fill="#e9e5dd" stroke="#5d574c" stroke-width="1.1"/>
+<text transform="translate(79,2077) rotate(-90)" font-size="37.0" font-weight="600" fill="#5d574c" text-anchor="middle">INKLUSI</text>
+<path d="M780,2248 L780,2278" fill="none" stroke="#5d574c" stroke-width="1.5" marker-end="url(#pn)"/>
+<rect x="120" y="2278" width="1320" height="84" rx="4" fill="#ffffff" stroke="#5d574c" stroke-width="1.8"/>
+<text x="780" y="2333" font-size="38.8" font-weight="400" fill="#1b1d21" text-anchor="middle">Matriks dimensi × tataran → sintesis pustaka → pernyataan celah penelitian</text>
+<text x="780" y="2408" font-size="31.7" font-weight="400" fill="#1b1d21" text-anchor="middle">Kotak bergaris putus-putus adalah pengeluaran, bukan tahap alur. Penelusuran dijalankan 2 Agustus</text>
+<text x="780" y="2449" font-size="31.7" font-weight="400" fill="#1b1d21" text-anchor="middle">2026.</text>
+<text x="780" y="2496" font-size="31.7" font-weight="400" fill="#1b1d21" text-anchor="middle">Penyaringan dan penilaian kelayakan memakai aturan kata kunci yang dapat diulang, atas judul,</text>
+<text x="780" y="2538" font-size="31.7" font-weight="400" fill="#1b1d21" text-anchor="middle">abstrak, dan metadata; penilaian teks penuh serta pemeriksaan oleh penilai kedua belum</text>
+<text x="780" y="2579" font-size="31.7" font-weight="400" fill="#1b1d21" text-anchor="middle">dijalankan.</text>
+<text x="780" y="2626" font-size="31.7" font-weight="400" fill="#1b1d21" text-anchor="middle">Disusun mengikuti panduan pelaporan PRISMA 2020 (Page et al., 2021).</text>
+</svg>
